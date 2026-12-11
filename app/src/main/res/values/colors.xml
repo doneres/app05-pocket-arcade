@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base escura de fliperama -->
+    <color name="fundo">#0E0B1F</color>
+    <color name="superficie">#18143A</color>
+    <color name="superficie_alta">#241E52</color>
+    <color name="borda">#3B3470</color>
+    <color name="texto">#F3F0FF</color>
+    <color name="texto_suave">#ABA4D6</color>
+
+    <!-- Neons: um para cada desafio -->
+    <color name="neon_ciano">#22D3EE</color>
+    <color name="neon_magenta">#E040FB</color>
+    <color name="neon_laranja">#FF8A3D</color>
+    <color name="neon_amarelo">#FFD54A</color>
+    <color name="neon_verde">#3DDC84</color>
+    <color name="neon_vermelho">#FF5370</color>
+
+    <!-- Pistas do Código Secreto (lógica do TERMO) -->
+    <color name="pista_certa">#3DDC84</color>
+    <color name="pista_deslocada">#FFC83D</color>
+    <color name="pista_ausente">#5C6580</color>
+    <color name="texto_pista">#0E0B1F</color>
+</resources>

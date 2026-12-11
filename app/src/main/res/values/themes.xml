@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.PocketArcade" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/neon_ciano</item>
+        <item name="colorPrimaryVariant">@color/superficie_alta</item>
+        <item name="colorOnPrimary">@color/fundo</item>
+        <item name="colorSecondary">@color/neon_magenta</item>
+        <item name="colorOnSecondary">@color/fundo</item>
+        <item name="colorError">@color/neon_vermelho</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:statusBarColor">@color/fundo</item>
+        <item name="android:navigationBarColor">@color/fundo</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+        <item name="android:textColorSecondary">@color/texto_suave</item>
+        <item name="textInputStyle">@style/Widget.Arcade.Campo</item>
+        <item name="materialCardViewStyle">@style/Widget.Arcade.Cartao</item>
+    </style>
+
+    <style name="Widget.Arcade.Campo" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/borda_campo</item>
+        <item name="hintTextColor">@color/neon_ciano</item>
+        <item name="boxBackgroundColor">@color/superficie</item>
+        <item name="android:textColorHint">@color/texto_suave</item>
+        <item name="helperTextTextColor">@color/texto_suave</item>
+        <item name="boxCornerRadiusTopStart">@dimen/raio_botao</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/raio_botao</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/raio_botao</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/raio_botao</item>
+    </style>
+
+    <style name="Widget.Arcade.Cartao" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/superficie</item>
+        <item name="cardCornerRadius">@dimen/raio_cartao</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/borda</item>
+        <item name="strokeWidth">@dimen/borda_cartao</item>
+    </style>
+
+    <!-- Botão principal (preenchido) -->
+    <style name="Widget.Arcade.Botao" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/neon_ciano</item>
+        <item name="android:textColor">@color/fundo</item>
+        <item name="android:minHeight">@dimen/altura_botao</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">@dimen/raio_botao</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="iconTint">@color/fundo</item>
+    </style>
+
+    <!-- Botão secundário (contorno) -->
+    <style name="Widget.Arcade.BotaoContorno" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/borda</item>
+        <item name="strokeWidth">@dimen/borda_cartao</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:minHeight">@dimen/altura_botao</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">@dimen/raio_botao</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="iconTint">@color/texto</item>
+        <item name="rippleColor">@color/borda</item>
+    </style>
+
+    <!-- Textos reutilizados -->
+    <style name="Texto.Titulo" parent="">
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">@dimen/texto_titulo</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Texto.Subtitulo" parent="">
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:textSize">@dimen/texto_subtitulo</item>
+    </style>
+
+    <style name="Texto.Secao" parent="">
+        <item name="android:textColor">@color/neon_ciano</item>
+        <item name="android:textSize">@dimen/texto_pequeno</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+
+    <style name="Texto.Selo" parent="">
+        <item name="android:background">@drawable/bg_selo</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="Texto.Celula" parent="">
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">@dimen/texto_corpo</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Quadradinho colorido da legenda de pistas (a cor vem de drawableTint) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <size android:width="14dp" android:height="14dp" />
+    <corners android:radius="4dp" />
+    <solid android:color="#FFFFFFFF" />
+</shape>

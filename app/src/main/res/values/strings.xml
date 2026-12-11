@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket Arcade</string>
+
+    <!-- ===== Comuns ===== -->
+    <string name="btn_voltar_central">Voltar à Central</string>
+    <string name="btn_encerrar_sessao">Encerrar sessão</string>
+    <string name="jogador_atual">Jogador: %1$s</string>
+    <string name="erro_jogador_invalido">Jogador não identificado. Volte e informe um apelido válido.</string>
+
+    <!-- Nomes dos módulos (usados no retorno à Tela 1) -->
+    <string name="modulo_central">Central de Desafios</string>
+    <string name="modulo_scanner">Scanner de Mensagens</string>
+    <string name="modulo_arena">Arena PPT</string>
+    <string name="modulo_cofre">Código Secreto</string>
+    <string name="modulo_randomizador">Randomizador</string>
+
+    <!-- ===== Tela 1 · Apresentação ===== -->
+    <string name="titulo_apresentacao">Pocket Arcade</string>
+    <string name="edicao_apresentacao">NEON BYTE EDITION</string>
+    <string name="rotulo_ficha_jogador">Ficha do jogador</string>
+    <string name="aluno_nome">Douglas Neres Cavalcanti</string>
+    <string name="aluno_matricula">Matrícula 20242012000180</string>
+    <string name="aluno_curso">Análise e Desenvolvimento de Sistemas (ADS) · PUC Goiás</string>
+    <string name="hint_apelido">Seu apelido de jogador</string>
+    <string name="ajuda_apelido">Mínimo de 3 caracteres</string>
+    <string name="btn_entrar">Entrar no Pocket Arcade</string>
+    <string name="rodape_apresentacao">Trabalho individual · Prof. Fernando Gonçalves Abadia</string>
+    <string name="erro_apelido">O apelido precisa ter pelo menos 3 caracteres.</string>
+    <string name="sessao_encerrada">Sessão encerrada · último módulo: %1$s</string>
+
+    <!-- ===== Tela 2 · Central de Desafios ===== -->
+    <string name="saudacao">Olá, %1$s!</string>
+    <string name="subtitulo_central">Insira sua ficha e escolha um dos quatro desafios.</string>
+    <string name="secao_desafios">Desafios disponíveis</string>
+    <string name="btn_abrir">Abrir</string>
+
+    <string name="selo_scanner">TEXTO</string>
+    <string name="descricao_scanner">Analise qualquer mensagem: conte letras, palavras e vogais, veja o texto ao contrário e descubra se é um palíndromo.</string>
+    <string name="selo_arena">JOGO</string>
+    <string name="descricao_arena">Pedra, Papel e Tesoura contra a CPU em melhor de três. Quem fizer duas vitórias primeiro leva a partida.</string>
+    <string name="selo_cofre">LÓGICA</string>
+    <string name="descricao_cofre">Um cofre trancado com quatro dígitos diferentes. Você tem oito tentativas e pistas coloridas a cada palpite.</string>
+    <string name="selo_randomizador">LISTAS</string>
+    <string name="descricao_randomizador">Monte listas de filmes, comidas, lugares e desafios e deixe a sorte escolher por você.</string>
+
+    <string name="secao_regras">Regras da casa</string>
+    <string name="regra_voltar">◂ <b>Voltar à Central</b> fecha o desafio atual e revela esta tela, que continua na pilha.</string>
+    <string name="regra_encerrar">⏏ <b>Encerrar sessão</b> volta direto à tela inicial, sem duplicar telas.</string>
+    <string name="regra_feedback">♪ Sons e animações confirmam cada jogada. Aumente o volume!</string>
+    <string name="regra_placar">★ Cada desafio guarda o próprio placar enquanto estiver aberto.</string>
+
+    <!-- ===== Tela 3 · Scanner de Mensagens ===== -->
+    <string name="titulo_scanner">Scanner de Mensagens</string>
+    <string name="subtitulo_scanner">Digite uma mensagem e o scanner mede cada detalhe dela.</string>
+    <string name="hint_mensagem">Mensagem para analisar</string>
+    <string name="btn_analisar">Analisar</string>
+    <string name="btn_limpar">Limpar</string>
+    <string name="erro_mensagem_vazia">Digite uma mensagem para analisar.</string>
+    <string name="erro_mensagem_curta">A mensagem precisa ter pelo menos 3 caracteres (sem contar espaços).</string>
+    <string name="msg_scanner_limpo">Scanner limpo. Pronto para outra mensagem.</string>
+    <string name="cabecalho_medida">Medida</string>
+    <string name="cabecalho_resultado">Resultado</string>
+    <string name="medida_caracteres">Caracteres sem espaços</string>
+    <string name="medida_palavras">Palavras</string>
+    <string name="medida_vogais">Vogais</string>
+    <string name="medida_invertido">Texto invertido</string>
+    <string name="medida_palindromo">Palíndromo</string>
+    <string name="palindromo_sim">Sim ✓</string>
+    <string name="palindromo_nao">Não</string>
+    <string name="nota_palindromo">O palíndromo ignora espaços, maiúsculas, acentos e pontuação.</string>
+
+    <!-- ===== Tela 4 · Arena PPT ===== -->
+    <string name="titulo_arena">Arena PPT</string>
+    <string name="subtitulo_arena">Melhor de três. Empates não somam pontos.</string>
+    <string name="rotulo_cpu">CPU</string>
+    <string name="placar">%1$d × %2$d</string>
+    <string name="instrucao_arena">Escolha sua jogada</string>
+    <string name="jogada_pedra">Pedra</string>
+    <string name="jogada_papel">Papel</string>
+    <string name="jogada_tesoura">Tesoura</string>
+    <string name="aguardando_jogada">Aguardando sua jogada…</string>
+    <string name="rodada_vitoria">%1$s vence %2$s. Ponto seu!</string>
+    <string name="rodada_derrota">%1$s vence %2$s. Ponto da CPU.</string>
+    <string name="rodada_empate">Os dois escolheram %1$s. Empate!</string>
+    <string name="partida_vitoria">🏆 Você venceu a partida por %1$d × %2$d!</string>
+    <string name="partida_derrota">💀 A CPU venceu a partida por %1$d × %2$d.</string>
+    <string name="btn_nova_partida">Nova partida</string>
+    <string name="msg_partida_encerrada">A partida acabou. Toque em Nova partida.</string>
+
+    <!-- ===== Tela 5 · Código Secreto ===== -->
+    <string name="titulo_cofre">Cofre do Código Secreto</string>
+    <string name="subtitulo_cofre">Quatro dígitos diferentes · no máximo oito tentativas.</string>
+    <string name="digito_oculto">•</string>
+    <string name="hint_palpite">Seu palpite</string>
+    <string name="ajuda_palpite">Digite quatro números diferentes</string>
+    <string name="btn_tentar">Tentar</string>
+    <string name="tentativas_usadas">Tentativa %1$d de %2$d</string>
+    <string name="legenda_certa">Posição certa</string>
+    <string name="legenda_deslocada">Posição errada</string>
+    <string name="legenda_ausente">Não existe</string>
+    <string name="secao_historico">Histórico de tentativas</string>
+    <string name="historico_vazio">Nenhuma tentativa ainda. O cronômetro já está correndo!</string>
+    <string name="numero_tentativa">#%1$d</string>
+    <string name="resumo_tentativa">%1$d certo(s) · %2$d deslocado(s)</string>
+    <string name="erro_palpite_vazio">Digite um palpite antes de tentar.</string>
+    <string name="erro_palpite_tamanho">O palpite deve ter exatamente 4 números.</string>
+    <string name="erro_palpite_repetido">Os dígitos não podem se repetir.</string>
+    <string name="cofre_aberto">🔓 Cofre aberto!</string>
+    <string name="cofre_bloqueado">🔒 Cofre bloqueado!</string>
+    <string name="detalhe_vitoria">Você descobriu o código %1$s em %2$s e %3$s.</string>
+    <string name="detalhe_derrota">O código era %1$s. Você usou %2$s em %3$s.</string>
+    <plurals name="qtd_tentativas">
+        <item quantity="one">%1$d tentativa</item>
+        <item quantity="other">%1$d tentativas</item>
+    </plurals>
+    <string name="tempo_segundos">%1$d s</string>
+    <string name="tempo_minutos">%1$d min %2$02d s</string>
+
+    <!-- ===== Tela 6 · Randomizador ===== -->
+    <string name="titulo_randomizador">Randomizador</string>
+    <string name="subtitulo_randomizador">Cadastre itens por categoria e sorteie um deles.</string>
+    <string name="hint_valor">Novo item</string>
+    <string name="btn_adicionar">Adicionar</string>
+    <string name="btn_sortear">Sortear</string>
+    <string name="btn_ver_grade">Grade</string>
+    <string name="btn_ver_lista">Lista</string>
+    <string name="dica_remover">Segure um item para removê-lo.</string>
+    <string name="erro_valor_vazio">Digite um item para adicionar.</string>
+    <string name="erro_valor_curto">O item precisa ter pelo menos 2 caracteres.</string>
+    <string name="erro_valor_duplicado">%1$s já está em %2$s.</string>
+    <string name="msg_item_adicionado">%1$s entrou em %2$s.</string>
+    <string name="msg_item_removido">%1$s saiu da lista.</string>
+    <string name="msg_sorteio_vazio">Não há itens em %1$s para sortear.</string>
+    <string name="resultado_sorteio">Sorteado em %1$s</string>
+    <plurals name="qtd_itens">
+        <item quantity="one">%1$d item na lista</item>
+        <item quantity="other">%1$d itens na lista</item>
+    </plurals>
+
+    <string-array name="categorias">
+        <item>Filmes</item>
+        <item>Comidas</item>
+        <item>Lugares</item>
+        <item>Desafios</item>
+        <item>Músicas</item>
+    </string-array>
+
+    <!-- Itens iniciais de cada categoria (mesma ordem do array "categorias") -->
+    <string-array name="itens_filmes">
+        <item>De Volta para o Futuro</item>
+        <item>Matrix</item>
+        <item>Toy Story</item>
+    </string-array>
+    <string-array name="itens_comidas">
+        <item>Pão de queijo</item>
+        <item>Pizza de calabresa</item>
+        <item>Açaí na tigela</item>
+    </string-array>
+    <string-array name="itens_lugares">
+        <item>Chapada dos Veadeiros</item>
+        <item>Fernando de Noronha</item>
+        <item>Museu do Amanhã</item>
+    </string-array>
+    <string-array name="itens_desafios">
+        <item>Ficar um dia sem celular</item>
+        <item>Fazer 20 flexões</item>
+        <item>Aprender 5 palavras em japonês</item>
+    </string-array>
+    <string-array name="itens_musicas">
+        <item>Garota de Ipanema</item>
+        <item>Aquarela</item>
+        <item>Evidências</item>
+    </string-array>
+
+    <!-- ===== Acessibilidade (contentDescription) ===== -->
+    <string name="cd_logo">Logotipo do Pocket Arcade: um controle de videogame neon</string>
+    <string name="cd_scanner">Ícone do Scanner de Mensagens: envelope com lupa</string>
+    <string name="cd_arena">Ícone da Arena: tesoura neon</string>
+    <string name="cd_cofre">Ícone do Código Secreto: cofre com teclado numérico</string>
+    <string name="cd_randomizador">Ícone do Randomizador: setas embaralhadas</string>
+    <string name="cd_pedra">Jogar pedra</string>
+    <string name="cd_papel">Jogar papel</string>
+    <string name="cd_tesoura">Jogar tesoura</string>
+    <string name="cd_jogada_jogador">Sua jogada</string>
+    <string name="cd_jogada_cpu">Jogada da CPU</string>
+    <string name="cd_alternar_layout">Alternar entre lista e grade</string>
+</resources>

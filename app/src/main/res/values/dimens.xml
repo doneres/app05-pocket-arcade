@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margem_tela">20dp</dimen>
+    <dimen name="espaco_p">6dp</dimen>
+    <dimen name="espaco_m">12dp</dimen>
+    <dimen name="espaco_g">20dp</dimen>
+    <dimen name="espaco_gg">28dp</dimen>
+
+    <dimen name="raio_cartao">18dp</dimen>
+    <dimen name="raio_botao">14dp</dimen>
+    <dimen name="borda_cartao">1.5dp</dimen>
+    <dimen name="altura_botao">54dp</dimen>
+
+    <dimen name="logo_grande">120dp</dimen>
+    <dimen name="icone_painel">64dp</dimen>
+    <dimen name="icone_duelo">96dp</dimen>
+    <dimen name="celula_digito">46dp</dimen>
+
+    <dimen name="texto_titulo">28sp</dimen>
+    <dimen name="texto_subtitulo">15sp</dimen>
+    <dimen name="texto_corpo">15sp</dimen>
+    <dimen name="texto_pequeno">13sp</dimen>
+    <dimen name="texto_placar">40sp</dimen>
+    <dimen name="texto_digito">22sp</dimen>
+</resources>

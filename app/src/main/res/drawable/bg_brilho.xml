@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brilho atrás do logotipo na tela de apresentação -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <gradient android:type="radial" android:gradientRadius="50%p" android:startColor="#66E040FB" android:centerColor="#2222D3EE" android:endColor="#000E0B1F" />
+</shape>

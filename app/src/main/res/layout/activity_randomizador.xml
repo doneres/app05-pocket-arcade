@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tela 6 · Randomizador -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/raizRandomizador"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="@dimen/margem_tela"
+    android:paddingTop="@dimen/espaco_m"
+    android:paddingEnd="@dimen/margem_tela"
+    android:paddingBottom="@dimen/espaco_m"
+    tools:context=".RandomizadorActivity">
+
+    <!-- ===== Cabeçalho ===== -->
+    <ImageView
+        android:id="@+id/imgDesafio"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:contentDescription="@string/cd_randomizador"
+        android:src="@drawable/ic_randomizador"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtTituloDesafio"
+        style="@style/Texto.Titulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/espaco_m"
+        android:text="@string/titulo_randomizador"
+        android:textSize="22sp"
+        app:layout_constraintEnd_toStartOf="@id/txtJogador"
+        app:layout_constraintStart_toEndOf="@id/imgDesafio"
+        app:layout_constraintTop_toTopOf="@id/imgDesafio" />
+
+    <TextView
+        android:id="@+id/txtSubtituloDesafio"
+        style="@style/Texto.Subtitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/subtitulo_randomizador"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/txtTituloDesafio"
+        app:layout_constraintTop_toBottomOf="@id/txtTituloDesafio" />
+
+    <TextView
+        android:id="@+id/txtJogador"
+        style="@style/Texto.Selo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/neon_amarelo"
+        app:layout_constraintBottom_toBottomOf="@id/txtTituloDesafio"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/txtTituloDesafio"
+        tools:text="Jogador: Doug" />
+
+    <!-- ===== Cadastro ===== -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilValor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/espaco_m"
+        android:hint="@string/hint_valor"
+        app:boxStrokeColor="@color/borda_campo_amarelo"
+        app:hintTextColor="@color/neon_amarelo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtSubtituloDesafio">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edtValor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences"
+            android:maxLength="40"
+            android:maxLines="1"
+            android:textColor="@color/texto" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Spinner
+        android:id="@+id/spinnerCategoria"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/altura_botao"
+        android:layout_marginTop="@dimen/espaco_p"
+        android:layout_marginEnd="@dimen/espaco_p"
+        android:background="@drawable/bg_spinner"
+        android:popupBackground="@color/superficie_alta"
+        android:spinnerMode="dropdown"
+        app:layout_constraintEnd_toStartOf="@id/btnAdicionar"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tilValor" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAdicionar"
+        style="@style/Widget.Arcade.Botao"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/espaco_p"
+        android:text="@string/btn_adicionar"
+        app:backgroundTint="@color/neon_amarelo"
+        app:icon="@drawable/ic_adicionar"
+        app:layout_constraintBottom_toBottomOf="@id/spinnerCategoria"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/spinnerCategoria"
+        app:layout_constraintTop_toTopOf="@id/spinnerCategoria" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSortear"
+        style="@style/Widget.Arcade.Botao"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/espaco_m"
+        android:layout_marginEnd="@dimen/espaco_p"
+        android:text="@string/btn_sortear"
+        app:backgroundTint="@color/neon_magenta"
+        app:icon="@drawable/ic_dado"
+        app:layout_constraintEnd_toStartOf="@id/btnAlternarLayout"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spinnerCategoria" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAlternarLayout"
+        style="@style/Widget.Arcade.BotaoContorno"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/espaco_p"
+        android:contentDescription="@string/cd_alternar_layout"
+        android:text="@string/btn_ver_grade"
+        app:icon="@drawable/ic_grade"
+        app:layout_constraintBottom_toBottomOf="@id/btnSortear"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@id/btnSortear"
+        app:layout_constraintTop_toTopOf="@id/btnSortear" />
+
+    <!-- Resultado do sorteio: aparece animado -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardSorteio"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/espaco_m"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/superficie_alta"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnSortear"
+        app:strokeColor="@color/neon_amarelo"
+        tools:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/espaco_m">
+
+            <TextView
+                android:id="@+id/txtRotuloSorteio"
+                style="@style/Texto.Secao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/neon_amarelo"
+                tools:text="Sorteado em Filmes" />
+
+            <TextView
+                android:id="@+id/txtItemSorteado"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:textColor="@color/texto"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                tools:text="Matrix" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- ===== Lista ===== -->
+    <TextView
+        android:id="@+id/txtContadorItens"
+        style="@style/Texto.Secao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/espaco_m"
+        android:textColor="@color/neon_amarelo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cardSorteio"
+        tools:text="15 itens na lista" />
+
+    <TextView
+        android:id="@+id/txtDicaRemover"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/espaco_m"
+        android:gravity="end"
+        android:text="@string/dica_remover"
+        android:textColor="@color/texto_suave"
+        android:textSize="12sp"
+        app:layout_constraintBaseline_toBaselineOf="@id/txtContadorItens"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/txtContadorItens" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerItens"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/espaco_p"
+        android:layout_marginBottom="@dimen/espaco_m"
+        android:clipToPadding="false"
+        app:layout_constraintBottom_toTopOf="@id/rodape"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtContadorItens"
+        tools:listitem="@layout/item_sorteio" />
+
+    <include
+        android:id="@+id/rodape"
+        layout="@layout/inc_rodape_desafio"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

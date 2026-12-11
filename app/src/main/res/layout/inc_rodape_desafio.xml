@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rodapé dos desafios: Voltar (finish) e Encerrar sessão (CLEAR_TOP | SINGLE_TOP) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVoltarCentral"
+        style="@style/Widget.Arcade.BotaoContorno"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/espaco_p"
+        android:layout_weight="1"
+        android:text="@string/btn_voltar_central"
+        app:icon="@drawable/ic_voltar"
+        app:iconGravity="textStart" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEncerrarSessao"
+        style="@style/Widget.Arcade.BotaoContorno"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/espaco_p"
+        android:layout_weight="1"
+        android:text="@string/btn_encerrar_sessao"
+        android:textColor="@color/neon_vermelho"
+        app:icon="@drawable/ic_sair"
+        app:iconGravity="textStart"
+        app:iconTint="@color/neon_vermelho"
+        app:strokeColor="@color/neon_vermelho" />
+</LinearLayout>

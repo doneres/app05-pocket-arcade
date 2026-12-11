@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Contorno do campo: neon quando focado, discreto quando não -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/neon_ciano" android:state_focused="true" />
+    <item android:color="@color/neon_ciano" android:state_hovered="true" />
+    <item android:color="@color/borda" />
+</selector>

@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/raizScanner"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    tools:context=".ScannerActivity">
+
+    <LinearLayout
+        android:id="@+id/conteudoScanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/margem_tela">
+        <LinearLayout
+            android:id="@+id/cabecalho"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/imgDesafio"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:contentDescription="@string/cd_scanner"
+                android:src="@drawable/ic_scanner" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/espaco_m"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtTituloDesafio"
+                    style="@style/Texto.Titulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/titulo_scanner"
+                    android:textSize="24sp" />
+
+                <TextView
+                    android:id="@+id/txtSubtituloDesafio"
+                    style="@style/Texto.Subtitulo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/subtitulo_scanner"
+                    android:textSize="@dimen/texto_pequeno" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtJogador"
+            style="@style/Texto.Selo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_m"
+            android:textColor="@color/neon_ciano"
+            tools:text="Jogador: Doug" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilMensagem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_g"
+            android:hint="@string/hint_mensagem"
+            app:counterEnabled="true"
+            app:counterMaxLength="200">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtMensagem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="top"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine|textCapSentences"
+                android:maxLength="200"
+                android:minLines="2"
+                android:textColor="@color/texto" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout
+            android:id="@+id/linhaBotoesScanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_m"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAnalisar"
+                style="@style/Widget.Arcade.Botao"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/espaco_p"
+                android:layout_weight="1"
+                android:text="@string/btn_analisar" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLimpar"
+                style="@style/Widget.Arcade.BotaoContorno"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/espaco_p"
+                android:layout_weight="1"
+                android:text="@string/btn_limpar" />
+        </LinearLayout>
+
+        <!-- Painel de resultado: aparece animado depois da análise -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardResultadoScanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_g"
+            android:visibility="gone"
+            app:strokeColor="@color/neon_ciano"
+            tools:visibility="visible">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/espaco_g">
+
+                <TableLayout
+                    android:id="@+id/tabelaResultado"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:shrinkColumns="1"
+                    android:stretchColumns="1">
+
+                    <TableRow>
+                        <TextView
+                            style="@style/Texto.Secao"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cabecalho_medida" />
+
+                        <TextView
+                            style="@style/Texto.Secao"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/espaco_m"
+                            android:text="@string/cabecalho_resultado" />
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView
+                            style="@style/Texto.Celula"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/medida_caracteres"
+                            android:textColor="@color/texto_suave" />
+
+                        <TextView
+                            android:id="@+id/txtCaracteres"
+                            style="@style/Texto.Celula"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/espaco_m"
+                            android:fontFamily="monospace"
+                            android:textStyle="bold" />
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView
+                            style="@style/Texto.Celula"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/medida_palavras"
+                            android:textColor="@color/texto_suave" />
+
+                        <TextView
+                            android:id="@+id/txtPalavras"
+                            style="@style/Texto.Celula"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/espaco_m"
+                            android:fontFamily="monospace"
+                            android:textStyle="bold" />
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView
+                            style="@style/Texto.Celula"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/medida_vogais"
+                            android:textColor="@color/texto_suave" />
+
+                        <TextView
+                            android:id="@+id/txtVogais"
+                            style="@style/Texto.Celula"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/espaco_m"
+                            android:fontFamily="monospace"
+                            android:textStyle="bold" />
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView
+                            style="@style/Texto.Celula"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/medida_invertido"
+                            android:textColor="@color/texto_suave" />
+
+                        <TextView
+                            android:id="@+id/txtInvertido"
+                            style="@style/Texto.Celula"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/espaco_m"
+                            android:fontFamily="monospace"
+                            android:textStyle="bold" />
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView
+                            style="@style/Texto.Celula"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/medida_palindromo"
+                            android:textColor="@color/texto_suave" />
+
+                        <TextView
+                            android:id="@+id/txtPalindromo"
+                            style="@style/Texto.Celula"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/espaco_m"
+                            android:fontFamily="monospace"
+                            android:textStyle="bold" />
+                    </TableRow>
+                </TableLayout>
+
+                <TextView
+                    android:id="@+id/txtNotaPalindromo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/espaco_m"
+                    android:text="@string/nota_palindromo"
+                    android:textColor="@color/texto_suave"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <include
+            android:id="@+id/rodape"
+            layout="@layout/inc_rodape_desafio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/espaco_g" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
